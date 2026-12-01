@@ -1,7 +1,8 @@
 This is a test for the fun lab 
-*Italic*
+*Italic requirement hellooooooooo*
 
 ![CSE Image](./cse.png)
 
 
-*https://cse29.site/week1/index.html*
+[This is our site for our class ]([URL](https://cse29.site)
+
